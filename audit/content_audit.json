@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "chunk_integrity": "pass",
+    "index_bidirectional_resolution": "pass",
+    "line_coverage": "pass",
+    "local_path_scan": "pass",
+    "manifest_checksums": "pass",
+    "rebuild_reproducibility": "byte-identical",
+    "sampled_body_diffs": "20 deterministic samples matched",
+    "source_counts": "pass"
+  },
+  "counts": {
+    "chunks": {
+      "tbmp": 773,
+      "tmep": 2188
+    },
+    "containers": {
+      "tbmp": 114,
+      "tmep": 131
+    },
+    "source_files": {
+      "tbmp": 19,
+      "tmep": 56
+    }
+  },
+  "failures": [],
+  "heading_counts": {
+    "TBMP": 872,
+    "TMEP": 2240
+  },
+  "index": {
+    "combined_index_size": 488165,
+    "container_counts": {
+      "TBMP": 114,
+      "TMEP": 131
+    },
+    "entry_counts": {
+      "TBMP": 887,
+      "TMEP": 2319
+    },
+    "index_sizes": {
+      "tbmp-index.json": 124073,
+      "tmep-index.json": 364092
+    }
+  },
+  "manifest_spec_version": "1.1",
+  "sampled_chunks": [
+    "tbmp/tbmp-0203-01-a.md",
+    "tbmp/tbmp-0218.md",
+    "tbmp/tbmp-0305-01.md",
+    "tbmp/tbmp-0404-03-a-1.md",
+    "tmep/tmep-0301-02-f.md",
+    "tmep/tmep-0310.md",
+    "tmep/tmep-0701.md",
+    "tmep/tmep-0716-01.md",
+    "tmep/tmep-1108-03-a.md",
+    "tmep/tmep-1202-19-e-iii.md",
+    "tmep/tmep-1202-19-g-i.md",
+    "tmep/tmep-1205-01-d-i-b.md",
+    "tmep/tmep-1212-02-f-ii-b.md",
+    "tmep/tmep-1214-02.md",
+    "tmep/tmep-1303-01-a.md",
+    "tmep/tmep-1402-11-a-xii.md",
+    "tmep/tmep-1402-11-b.md",
+    "tmep/tmep-1403-03.md",
+    "tmep/tmep-1710-02.md",
+    "tmep/tmep-chapter-1900-madrid-protocol-intro.md"
+  ],
+  "status": "pass"
+}
