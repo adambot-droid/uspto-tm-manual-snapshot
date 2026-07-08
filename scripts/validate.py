@@ -569,8 +569,12 @@ def sensitive_terms() -> list[str]:
         "project-" + "upload",
     ]
     home = Path.home()
-    for value in {home.as_posix(), home.name, os.environ.get("USER", ""), os.environ.get("LOGNAME", "")}:
+    generic_account_names = {"root"}
+    for value in {home.as_posix(), os.environ.get("HOME", "")}:
         if value:
+            terms.append(value)
+    for value in {home.name, os.environ.get("USER", ""), os.environ.get("LOGNAME", "")}:
+        if value and value not in generic_account_names:
             terms.append(value)
     return sorted(set(terms), key=len, reverse=True)
 
